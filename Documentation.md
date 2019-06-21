@@ -8,12 +8,12 @@ Papers
 Introduction
 Read this first for all target computer languages!
 
-[Introduction to Robot Raconteur using Python](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/IntroductionToRobotRaconteur-2017-03-18.pdf) (2017-03-18)- Main reference for Robot Raconteur, also Python reference.
+[Introduction to Robot Raconteur using Python](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/IntroductionToRobotRaconteur-2019-06-19.pdf) (2019-06-19)- Main reference for Robot Raconteur, also Python reference.
 
 Documentation
 The following PDF files contain the reference for using Robot Raconteur® on other languages.
 
-[Robot Raconteur using C++](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurCPP-2016-05-03.pdf) (2016-05-03)
+[Robot Raconteur using C++](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurCPP-2016-05-03.pdf) (2019-06-19)
 
 [Robot Raconteur using C#](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurCPP-2016-05-03.pdf) (2016-05-03)
 
