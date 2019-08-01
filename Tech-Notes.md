@@ -1,1 +1,1 @@
-[Node Discovery and Wireless Networks](Node Discovery and Wireless Networks)
+[Node Discovery and Wireless Networks](Node-Discovery-and-Wireless-Networks)
