@@ -1,6 +1,6 @@
 ## TL;DR
 
-**If you can't discover devices over wireless networks, check to make sure that IPv6 is supported and IPv6 multicast packets are not blocked. By default most wireless access points/routers will filter IPv6 multicast packets. Try dd-wrt with IPv6 Multicast disabled.**
+**If you can't discover devices over wireless networks, check to make sure that IPv6 is supported and IPv6 multicast packets are not blocked. By default most wireless access points/routers will filter IPv6 multicast packets. Try dd-wrt with IPv6 multicast filtering disabled.**
 
 ## Discovery Overview
 
