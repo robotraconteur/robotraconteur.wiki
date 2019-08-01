@@ -50,8 +50,8 @@ Enable the service using the `systemctl` command. Note that this is **not** run 
 
 The service will now be started at boot. The service can started and stopped if needed:
 
-        systemctl --user start create_service
-        systemctl --user stop create_service
+    systemctl --user start create_service
+    systemctl --user stop create_service
 
 ### References
 
