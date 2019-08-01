@@ -4,4 +4,4 @@ Welcome to the Robot Raconteur wiki!
 
 [Download](Download)
 
-[Tech Notes](TechNotes)
+[Tech Notes](Tech-Notes)
