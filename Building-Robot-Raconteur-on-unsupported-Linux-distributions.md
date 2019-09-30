@@ -2,7 +2,7 @@ Currently Robot Raconteur binaries and build instructions are provided for Ubunt
 
 Begin by installing dependencies. This list has been tested in Ubuntu Trusty. If you are using a different distribution, you will need to find these various packages in your distributions package manager.
 
-    sudo apt install apt-get install python2.7-dev libpython2.7-dev libssl1.0.0 zlib1g zlib1g-dev libssl-dev libusb-1.0-0 libusb-1.0-0-dev libdbus-1-3 libdbus-1-dev libbluetooth3 libbluetooth-dev zlib1g zlib1g-dev python-numpy python-setuptools python-wheel git cmake-qt-gui g++ make autoconf automake libtool bison libpcre3-dev -y
+    sudo apt install apt-get install python2.7-dev libpython2.7-dev libssl1.0.0 zlib1g zlib1g-dev libssl-dev libusb-1.0-0 libusb-1.0-0-dev libdbus-1-3 libdbus-1-dev libbluetooth3 libbluetooth-dev zlib1g zlib1g-dev python-numpy python-setuptools python-wheel git cmake g++ make autoconf automake libtool bison libpcre3-dev -y
 
 Ubuntu Trusty uses CMake 2.8.12, which is below the minimum CMake 3.3 required for Robot Raconteur. Download and build cmake from source.
 
