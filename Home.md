@@ -5,3 +5,5 @@ Welcome to the Robot Raconteur wiki!
 [Download](Download)
 
 [Tech Notes](Tech-Notes)
+
+[Logging](Logging)
