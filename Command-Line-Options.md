@@ -19,6 +19,7 @@ The following options are available:
 | `--robotraconteur-local-enable=` | boolean | true | true | Enable Local transport |
 | `--robotraconteur-tcp-enable=` | boolean | true | true | Enable TCP transport |
 | `--robotraconteur-hardware-enable=` | boolean | true | true | Enable Hardware transport (USB,PCIe,Bluetooth) |
+| `--robotraconteur-intra-enable=` | boolean | true | true | Enable Intra transport |
 | `--robotraconteur-local-start-server=` | boolean | false | true | Start Local transport server |
 | `--robotraconteur-local-start-client=` | boolean | false | false| Start Local transport named client. Ignored if `start-server` is `true` |
 | `--robotraconteur-local-start-server-public=` | boolean | false | true | Start Local transport server as public on local machine |
@@ -26,6 +27,7 @@ The following options are available:
 | `--robotraconteur-tcp-start-server-sharer=` | boolean | false | true | Start TCP transport server using port sharer |
 | `--robotraconteur-tcp-ws-add-origin=` | string |  |  | Comma separated list of WebSocket origins to add to TCP transport access control |
 | `--robotraconteur-tcp-ws-remove-origin=` | string |  |  | Comma separated list of WebSocket origins to remove from TCP transport access control |
+| `--robotraconteur-intra-start-server=` | boolean | false | true | Start Intra transport server |
 | `--robotraconteur-disable-timeouts=` | boolean | false | false | Disable timeouts by setting to a large value (for debugging purposes) |
 | `--robotraconteur-disable-message3=` | boolean | false | false | |
 | `--robotraconteur-disable-stringtable=` | boolean | false | false | |
@@ -34,7 +36,9 @@ The following options are available:
 | `--robotraconteur-nodeid=` | string |  | | Override the NodeID for the node. NodeID is typically determined by the Local transport on startup using system cache |
 | `--robotraconteur-nodename=` | string |  | *program specific* | Override the NodeName for the node. The default NodeName is typically set by the program |
 | `--robotraconteur-tcp-port=` | string |  | *program specific* | Override the TCP listen port. The default port is typically set by the program |
-| `--robotraconteur-log-level` | string | WARNING | WARNING | Sets the log level of the node. This overrides the environmental variable. Valid settings are `FATAL`, `ERROR`, `WARNING`, `INFO`, `DEBUG`, `TRACE`.
+| `--robotraconteur-log-level=` | string | WARNING | WARNING | Sets the log level of the node. This overrides the environmental variable. Valid settings are `FATAL`, `ERROR`, `WARNING`, `INFO`, `DEBUG`, `TRACE`.
+| `--robotraconteur-local-tap-enable=` | boolean | false | false | Enable local tap feature (must also specify tap name) |
+| `--robotraconteur-local-tap-name=` | string | | | Name of local tap |
 
 ## Enable Command Line Options
 
