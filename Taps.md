@@ -23,7 +23,7 @@ The convenience module `RobotRaconteur.Client` does not read command line option
     import sys
 
     main():
-        with RR.ClientNodeSetup(sys.argv):
+        with RR.ClientNodeSetup(argv=sys.argv):
             # Put your main code here!
 
     if __name__ == "__main__":
