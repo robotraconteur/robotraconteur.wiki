@@ -7,9 +7,9 @@ Papers
 
 [Robot Raconteur Core C++](https://robotraconteur.github.io/robotraconteur/doc/core/latest/cpp/)
 
-### Older documentation
+[Robot Raconteur Core Python](https://robotraconteur.github.io/robotraconteur/doc/core/latest/python/)
 
-[Introduction to Robot Raconteur using Python](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/IntroductionToRobotRaconteur-2019-06-19.pdf) (2019-06-19)
+### Older documentation
 
 [Robot Raconteur using C#](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurCPP-2016-05-03.pdf) (2016-05-03)
 
