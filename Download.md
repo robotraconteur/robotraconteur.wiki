@@ -114,6 +114,6 @@ https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/Robot
 
 #### MATLAB
 
-The MATLAB library is available on the releases page on github. Unzip the contents of the archive and add the directory to the MATLAB path.
+The MATLAB library is available on the releases page on github. Open the mltbx file in MATLAB to install the toolbox.
 
-https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteur-0.12.0-MATLAB-maci64.tar.gz
+https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteurMatlab-0.12.0.mltbx
