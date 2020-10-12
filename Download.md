@@ -2,13 +2,13 @@
 
 ## Source Download
 
-https://github.com/robotraconteur/robotraconteur/archive/v0.9.0.zip
+https://github.com/robotraconteur/robotraconteur/archive/v0.12.0.zip
 
-https://github.com/robotraconteur/robotraconteur/archive/v0.9.0.tar.gz
+https://github.com/robotraconteur/robotraconteur/archive/v0.12.0.tar.gz
 
 ## Binary Files Installation
 
-Current Release: https://github.com/robotraconteur/robotraconteur/releases/tag/v0.9.0
+Current Release: https://github.com/robotraconteur/robotraconteur/releases/tag/v0.12.0
 
 ### Windows
 
@@ -110,10 +110,10 @@ The C\# library must be built from source.
 
 The Java library is available to download from the github release.
 
-https://github.com/robotraconteur/robotraconteur/releases/download/v0.9.0/RobotRaconteur-0.9.0-Java.zip
+https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteur-0.12.0-Java.zip
 
 #### MATLAB
 
 The MATLAB library is available on the releases page on github. Unzip the contents of the archive and add the directory to the MATLAB path.
 
-https://github.com/robotraconteur/robotraconteur/releases/download/v0.9.0/RobotRaconteur-0.9.0-MATLAB-maci64.tar.gz
+https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteur-0.12.0-MATLAB-maci64.tar.gz
