@@ -9,7 +9,7 @@ Papers
 
 [Robot Raconteur Core Python](https://robotraconteur.github.io/robotraconteur/doc/core/latest/python/)
 
-**MATLAB** Type `doc RobotRaconteur` after installing the Robot Raconteur Toolbox
+**MATLAB** Run `doc RobotRaconteur` in the command window after installing the Robot Raconteur Toolbox
 
 ### Older documentation
 
