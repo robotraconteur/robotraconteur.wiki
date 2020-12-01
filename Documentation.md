@@ -9,13 +9,13 @@ Papers
 
 [Robot Raconteur Core Python](https://robotraconteur.github.io/robotraconteur/doc/core/latest/python/)
 
+**MATLAB** Type `doc RobotRaconteur` after installing the Robot Raconteur Toolbox
+
 ### Older documentation
 
 [Robot Raconteur using C#](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurCPP-2016-05-03.pdf) (2016-05-03)
 
 [Robot Raconteur using Java](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurJava-2016-05-03.pdf) (2016-05-03)
-
-[Robot Raconteur using MATLAB](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurMatlab-2016-05-03.pdf) (2016-05-03)
 
 [Robot Raconteur for Web Browsers using Bridge.NET and HTML5/JavaScript](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurBridge-2016-05-03.pdf) (2016-05-03)
 
