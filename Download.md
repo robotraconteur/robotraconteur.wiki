@@ -83,7 +83,7 @@ The C\# library is available on NuGet. Search for "RobotRaconteurNET".
 The Linux native library must be installed using apt:
 
 ```
-sudo apt-get install python3-robotraconteur
+sudo apt-get install librobotraconteur-net-native
 ```
 
 #### Java
