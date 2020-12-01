@@ -2,25 +2,35 @@
 
 ## Source Download
 
-https://github.com/robotraconteur/robotraconteur/archive/v0.12.0.zip
+https://github.com/robotraconteur/robotraconteur/releases/download/v0.14.0/RobotRaconteur-0.14.0-Source.tar.gz
 
-https://github.com/robotraconteur/robotraconteur/archive/v0.12.0.tar.gz
+https://github.com/robotraconteur/robotraconteur/releases/download/v0.14.0/RobotRaconteur-0.14.0-Source.zip
 
-## Binary Files Installation
-
-Current Release: https://github.com/robotraconteur/robotraconteur/releases/tag/v0.12.0
+## Binary Installation
 
 ### Windows
 
 #### C++
 
-Use `vcpkg` to install the Robot Raconteur C++ library.
+`vcpkg` is used to install the Robot Raconteur C++ library. See https://github.com/microsoft/vcpkg for installation instructions.
+
+To build Robot Raconteur, clone the `vcpkg-robotraconteur` overlay repo in the vcpkg directory:
 
 ```
-vcpkg install robotraconteur
+git clone https://github.com/robotraconteur/vcpkg-robotraconteur.git
 ```
 
-If Robot Raconteur is not found, merge [johnwason/vcpkg](https://github.com/johnwason/vcpkg) into your vcpkg directory.
+and build the library:
+
+```
+vcpkg --overlay-ports=vcpkg-robotraconteur\ports install robotraconteur
+```
+
+To build x64, use:
+
+```
+vcpkg --overlay-ports=vcpkg-robotraconteur\ports install robotraconteur:x64-windows
+```
 
 #### Python
 
@@ -32,23 +42,19 @@ pip install robotraconteur
 
 #### C\# 
 
-The C\# library is available on NuGet.
-
-https://www.nuget.org/packages/RobotRaconteurNET/
+The C\# library is available on NuGet. Search for "RobotRaconteurNET".
 
 #### Java
 
 The Java library is available on the releases page on github.
 
-https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteur-0.12.0-Java.zip
-
 #### MATLAB
 
-The MATLAB library is available on the releases page on github. Open the mltbx file in MATLAB to install the toolbox.
+[![View robotraconteur on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur)
 
-https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteurMatlab-0.12.0.mltbx
+The MATLAB toolbox can be downloaded from the Matlab File Exchange. [https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur](https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur) Click "Download from GitHub" and save the file. Open the file with MATLAB to install the toolbox.
 
-### Ubuntu Xenial and Bionic
+### Ubuntu Xenial, Bionic, and Focal
 
 A PPA is available for Robot Raconteur. [https://launchpad.net/~robotraconteur/+archive/ubuntu/ppa](https://launchpad.net/~robotraconteur/+archive/ubuntu/ppa)
 
@@ -72,7 +78,13 @@ sudo apt-get install python3-robotraconteur
 
 #### C\# 
 
-C\# must be built from source
+The C\# library is available on NuGet. Search for "RobotRaconteurNET".
+
+The Linux native library must be installed using apt:
+
+```
+sudo apt-get install python3-robotraconteur
+```
 
 #### Java
 
@@ -80,9 +92,9 @@ Java must be built from source
 
 #### MATLAB
 
-The MATLAB library is available on the releases page on github. Open the mltbx file in MATLAB to install the toolbox.
+[![View robotraconteur on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur)
 
-https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteurMatlab-0.12.0.mltbx
+The MATLAB toolbox can be downloaded from the Matlab File Exchange. [https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur](https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur) Click "Download from GitHub" and save the file. Open the file with MATLAB to install the toolbox.
 
 ### Mac OSX
 
@@ -91,7 +103,7 @@ https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/Robot
 Use `brew` to install the Robot Raconteur C++ library.
 
 ```
-brew install johnwason/robotraconteur/robotraconteur
+brew install robotraconteur/robotraconteur/robotraconteur
 ```
 
 #### Python
@@ -110,10 +122,8 @@ The C\# library must be built from source.
 
 The Java library is available to download from the github release.
 
-https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteur-0.12.0-Java.zip
-
 #### MATLAB
 
-The MATLAB library is available on the releases page on github. Open the mltbx file in MATLAB to install the toolbox.
+[![View robotraconteur on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur)
 
-https://github.com/robotraconteur/robotraconteur/releases/download/v0.12.0/RobotRaconteurMatlab-0.12.0.mltbx
+The MATLAB toolbox can be downloaded from the Matlab File Exchange. [https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur](https://www.mathworks.com/matlabcentral/fileexchange/80509-robotraconteur) Click "Download from GitHub" and save the file. Open the file with MATLAB to install the toolbox.
