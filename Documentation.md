@@ -9,6 +9,8 @@ Papers
 
 [Robot Raconteur Core Python](https://robotraconteur.github.io/robotraconteur/doc/core/latest/python/)
 
+[Robot Raconteur Core C\# (dotnet)](https://robotraconteur.github.io/robotraconteur/doc/core/latest/net/)
+
 **MATLAB** Run `doc RobotRaconteur` in the command window after installing the Robot Raconteur Toolbox
 
 ### Older documentation
