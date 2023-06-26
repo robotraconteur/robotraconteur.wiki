@@ -26,7 +26,7 @@ listen port of the sharer is not being used.)
 
 The Linux port sharer application is a dotnet core application that installs as a systemd service. It will
 automatically run at boot in the background. A unix socket 
-`/var/run/robotraconteur/transport/tcp/portsharer/portsharer.sock" is created to accept incoming connections.
+`/var/run/robotraconteur/transport/tcp/portsharer/portsharer.sock` is created to accept incoming connections.
 By default, the group of this socket will be set to `robotraconteur` if a `robotraconteur` group is available, or `sudo`
 if not available. It is recommended that a `robotraconteur` user be created, but `sudo` will cover most
 normal users if it is not. Only root or members of the group will be able to use the port sharer.
