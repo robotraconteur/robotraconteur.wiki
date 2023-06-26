@@ -62,6 +62,8 @@ chmod +x dotnet-install.sh
 sudo ./dotnet-install.sh --version 6.0 --runtime dotnet
 ```
 
+For distributions other than Ubuntu see https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+
 ### Install Port Sharer
 
 The port sharer is distributed as a binary tar file.
