@@ -22,6 +22,17 @@ If the Node Setup classes are used to create the service, this command line opti
 of binding to the specified port. (Note that the `--robotraconteur-tcp-port=` option can be used to change the
 listen port of the sharer is not being used.)
 
+## Windows Setup
+
+Download and extract the following zip file:
+
+https://drive.google.com/uc?export=download&id=1BXMnXwtJOsuMHNLPhMflKzV9cZdUEwDG
+
+Run "RobotRaconteurPortSharerInstaller.msi". Click "OK" or "Next" through the installer. The installer
+will install the port sharer as a service and start the service. The port sharer creates files in
+`C:\ProgramData\RobotRaconteur\run\transport\tcp\portsharer` that are used by the nodes to locate the port
+sharer. Services and users with administrative privileges can access the sharer.
+
 ## Linux Setup
 
 The Linux port sharer application is a dotnet core application that installs as a systemd service. It will
