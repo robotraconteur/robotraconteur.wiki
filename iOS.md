@@ -24,3 +24,7 @@ The iOS simulator on Apple Silicon devices will attempt to run in arm64 mode. Th
 
 Robot Raconteur uses IPv4 and IPv6 multicast for discovery. It does not use ddns, for historical and performance reasons. (Robot Raconteur discovery is more aggressive than ddns). For this reason, the `com.apple.developer.networking.multicast` permission is required. This permission requires special review by Apple to be given. The reason is that multicast snooping has been used by spyware to monitor the local network. In most cases it should be relatively easy to get permission for a robotics application since local network access is obviously necessary. See
 https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_networking_multicast
+
+## Example
+
+See https://github.com/johnwason/RobotRaconteur_iOS_Test2 for a very rough example of using Robot Raconteur with iOS
