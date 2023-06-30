@@ -13,6 +13,8 @@ Papers
 
 **MATLAB** Run `doc RobotRaconteur` in the command window after installing the Robot Raconteur Toolbox
 
+[Robot Raconteur for iOS](https://github.com/robotraconteur/robotraconteur/wiki/iOS)
+
 ### Older documentation
 
 [Robot Raconteur using C#](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteurCPP-2016-05-03.pdf) (2016-05-03)
