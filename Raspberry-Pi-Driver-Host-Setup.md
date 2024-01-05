@@ -16,6 +16,14 @@ Any modern 64-bit Raspberry Pi versions 3B, 4B, or 5B should work fine. At the t
 
 ### Raspberry Pi CM4 with PCIe Carrier Adapter
 
+Raspberry Pi CM4 carriers with dual Ethernet jacks often use USB 3.0 chipsets for the Ethernet adapters, which provide no benefit over using the USB to Ethernet adapters described in the previous section. Only certain models use a PCIe chipset. The following suggested BOM uses the "WaveSHare Mini Dual Gigabit Ethernet Base Board" which uses a Realtek RTL8111H PCIe chipset.
+
+| Manufacturer | Manufacturer Number | Vendor | Vendor Number | Description |
+| ---  | --- | --- | --- | --- |
+| Raspberry Pi | SC0685 | Digikey | 2648-SC0685-ND | Raspberry Pi CM4 4 GB RAM |
+| SparkFun | COM-19041 | Digikey | 1568-COM-19041-ND | SD Card |
+| WaveShare | CM4-DUAL-ETH-MINI-BOX | WaveShare | CM4-DUAL-ETH-MINI-BOX | Mini Dual Gigabit Ethernet Mini-Computer Kit Designed for Raspberry Pi Compute Module 4 |
+
 ## System Network Isolation
 
 It is HIGHLY recommended that the overall system network be isolated from the local wide-area network! This can be accomplished using a standard home cable router or enterprise solution. A device that uses OpenWRT or DD-WRT is recommended since they provide more flexibility than routers with proprietary firmware. Most routers support OpenVPN connections, which allow for a client to securely access the network if necessary from the WAN.
