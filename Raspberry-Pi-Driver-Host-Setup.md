@@ -203,3 +203,74 @@ sudo apt install iptables-persistent
 
 Select "yes" when prompted to save the current iptables v4 rules.
 
+## Configure Device
+
+At this point, the networking setup for the Raspberry Pi is complete. The device should now be configured to operate on the 192.168.1.x subnet, and have a static IP address configured. The USB side network can be connected to an Ethernet switch, with the device and a laptop connected to the network. The laptop can be used to configure the device if necessary. The switch can be removed later and the device directly connected to the USB adapter.
+
+The device will need a static IP address. This can be configured using the device itself, or using the DHCP server on the Raspberry Pi. The DHCP server is typically the easier way to configure the static IP. See https://askubuntu.com/questions/406792/list-all-mac-addresses-and-their-associated-ip-addresses-in-my-local-network-la for examples of finding the MAC address of a device.
+
+First, determine the MAC address of the device. This is the address used by Ethernet for communication. The MAC address is often listed on the device itself with a sticker and a barcode. 
+
+Use `nmap` to find the MAC address of the device. Install using `sudo apt install nmap` if not already installed.
+
+```
+sudo nmap -sn 192.168.55.0/24
+```
+
+An example output:
+
+```
+Starting Nmap 7.80 ( https://nmap.org ) at 2024-01-05 15:46 EST
+Nmap scan report for 192.168.55.100
+Host is up (0.00073s latency).
+MAC Address: 8C:04:BA:85:62:D7 (Dell)
+Nmap scan report for rr-driver-test (192.168.55.1)
+Host is up.
+Nmap done: 256 IP addresses (2 hosts up) scanned in 2.97 seconds
+```
+
+In this example, the Dell laptop on the USB network is seen.
+
+Modify`/etc/dhcp/dhcpd.conf` to add a static IP address for the device:
+
+```
+sudo nano /etc/dhcp/dhcpd.conf
+```
+
+Modify adding the `host mydevice` entry:
+
+```
+default-lease-time 600;
+max-lease-time 7200;
+ddns-update-style none;
+
+subnet 192.168.55.0 netmask 255.255.255.0 {
+
+        option subnet-mask              255.255.255.0;
+        option domain-name-servers      1.1.1.1;
+        option ntp-servers              us.pool.ntp.org;
+        option routers                  192.168.55.1;
+        range                           192.168.55.100 192.168.55.200;
+        default-lease-time              600;
+        max-lease-time                  7200;
+        host mydevice { 
+            hardware ethernet <mac address>; 
+            fixed-address 192.168.55.10;
+        }
+}
+```
+
+Replace <mac address> with the mac address of the device, for example `8C:04:BA:85:62:D7`.
+
+Now restart the service:
+
+```
+sudo systemctl restart isc-dhcp-server.service
+```
+
+It may be necessary to restart both the device and Raspberry Pi.
+
+## Configure the Robot Raconteur driver software
+
+The driver software can now be installed as normal. Docker is recommended; see if a container is available for the driver and for arm64. The device will have IP address `192.168.55.10`. The Raspberry Pi will have IP address `192.168.55.1`. Robot Raconteur uses IPv6 for discovery, so no configuration should be required for the connection to the device if autodiscovery is used on the system network. If a direct address is required, IPv6 can still be used. For example, the IPv6 address (found using `ip a` command) for `eth0` is `fe80::dea6:32ff:fec4:34cf`. (Link local addresses start with `fe80::` and can be used for local networking). In this case, an example URL for Robot Raconteur would be `rr+tcp://[fe80::dea6:32ff:fec4:34cf]:55555?service=myservice`. Replace the port `55555` and service name `myservice` with the port and service name for the actual driver. See the Robot Raconteur documentation for more information on Robot Raconteur URL formats.
+
