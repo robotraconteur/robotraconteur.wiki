@@ -63,6 +63,15 @@ Install the SD card into the Raspberry Pi, connect the built-in Ethernet to the 
 
 Connect the USB Ethernet adapter to the Raspberry Pi and the device to be controlled.
 
+## Update all packages
+
+Run the following commands to update all packages:
+
+```
+sudo apt update
+sudo apt dist-upgrade -y
+```
+
 ## Determine USB Adapter name
 
 Run `ip a` on the device. There should be `lo` for the loopback, `eth0` for the built-in Ethernet, `wlan0` for the built-in WiFi, and a long alphanumeric name like `enx0050b6f3b85d` for the USB adapter. This name will be different for each device. Write down or copy this name to a text file. In future steps use this in place of `<adapter name>`
@@ -183,3 +192,14 @@ sudo iptables -A FORWARD -i enx0050b6f3b85d -o eth0 -j ACCEPT
 sudo iptables -A FORWARD -i eth0 -o enx0050b6f3b85d -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
 sudo iptables -A FORWARD -j DROP
 ```
+
+The NAT should be operational. The USB adapter network side should be able to access the Internet.
+
+Persist the settings:
+
+```
+sudo apt install iptables-persistent
+```
+
+Select "yes" when prompted to save the current iptables v4 rules.
+
