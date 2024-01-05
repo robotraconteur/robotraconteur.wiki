@@ -7,7 +7,7 @@ Any modern 64-bit Raspberry Pi versions 3B, 4B, or 5B should work fine. At the t
 ### Raspberry Pi 4 with USB Adapter
 
 | Manufacturer | Manufacturer Number | Vendor | Vendor Number | Description |
-| ---  | --- | --- | --- |
+| ---  | --- | --- | --- | --- |
 | Raspberry Pi | SC0193(9) | Digikey | 2648-SC0193(9)-ND | Raspberry Pi 4 Model B |
 | Raspberry Pi | SC0445 | Digikey | 2648-SC0445-ND | Power Supply |
 | Raspberry Pi | SC0229 | Digikey | 2648-SC0229-ND | Case |
