@@ -54,7 +54,7 @@ int main(int argc, char* argv[])
 
 `makefile_example_client.cpp`
 
-```
+```cpp
 #include <RobotRaconteur.h>
 #include "experimental__makefile_example.h"
 #include "experimental__makefile_example_stubskel.h"
@@ -81,7 +81,7 @@ int main(int argc, char* argv[])
 
 These three files implement a custom service type (robdef) and example client/service. The `CMakeLists.txt` file for this example would be:
 
-```
+```cmake
 cmake_minimum_required(VERSION 3.15)
 project(makefile_example)
 
@@ -102,7 +102,7 @@ target_link_libraries(makefile_example_client RobotRaconteurCore )
 ```
 An equivalent `Makefile` would be:
 
-```
+```makefile
 all: makefile_example_service makefile_example_client
 
 RR_THUNK_GENERATED=experimental__makefile_example.h experimental__makefile_example_stubskel.h \
