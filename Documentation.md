@@ -1,9 +1,8 @@
 See [Releases](https://github.com/robotraconteur/robotraconteur/releases) for version information
 
-Papers
-[J. Wason, "Robot Raconteur® version 0.8: An Updated Communication System for Robotics, Automation, Building Control, and the Internet of Things", in Proc. IEEE Conference on Automation Science and Engineering, 2016, pp. 595-602.](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteur_CASE2016.pdf) [(Presentation Slides)](https://s3.amazonaws.com/robotraconteurpublicfiles/docs/RobotRaconteur_CASE2016_Slides.pdf)
-
 ### Programming Language Specific Documentation
+
+[Getting Started with Robot Raconteur](https://robotraconteur.github.io/robotraconteur/doc/core/latest/getting_started/)
 
 [Robot Raconteur Core C++](https://robotraconteur.github.io/robotraconteur/doc/core/latest/cpp/)
 
