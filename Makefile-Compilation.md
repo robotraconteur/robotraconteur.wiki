@@ -108,7 +108,7 @@ all: makefile_example_service makefile_example_client
 RR_THUNK_GENERATED=experimental__makefile_example.h experimental__makefile_example_stubskel.h \
 	experimental__makefile_example_stubskel.cpp
 
-RR_DEFINES=-DROBOTRACONTEUR_NO_CXX11 -DROBOTRACONTEUR_USE_OPENSSL
+RR_DEFINES=-DROBOTRACONTEUR_USE_OPENSSL
 
 $(RR_THUNK_GENERATED): 
 	RobotRaconteurGen --thunksource --lang=cpp --output-dir=. experimental.makefile_example.robdef
