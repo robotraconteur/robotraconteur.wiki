@@ -18,7 +18,7 @@ See [Releases](https://github.com/robotraconteur/robotraconteur/releases) for ve
 
 ### Examples
 
-See the examples/ directory in the source repository.
+See the `examples/` directory in the source repository.
 
 ### Older documentation
 
