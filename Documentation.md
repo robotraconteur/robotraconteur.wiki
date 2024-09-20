@@ -1,5 +1,7 @@
 See [Releases](https://github.com/robotraconteur/robotraconteur/releases) for version information
 
+Sign up for the [Mailing List](https://lists.robotraconteur.com/lists/?p=subscribe)!
+
 ### Programming Language Specific Documentation
 
 [Getting Started with Robot Raconteur](https://robotraconteur.github.io/robotraconteur/doc/core/latest/getting_started/)
