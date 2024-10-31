@@ -10,7 +10,7 @@ The [Getting Started Guide](https://robotraconteur.github.io/robotraconteur/doc/
 
 Use the following links to download the package for Windows. This package supports both 32 and 64 bit versions of LabVIEW on Windows. LabVIEW versions 2016 and newer are supported.
 
-* [wason_technology_llc_lib_robot_raconteur_for_labview-1.2.3.12.vip](https://files2.wasontech.com/robotraconteur/labview/vip/wason_technology_llc_lib_robot_raconteur_for_labview-1.2.3.12.vip)
+* [wason_technology_llc_lib_robot_raconteur_for_labview-1.2.3.14.vip](https://files2.wasontech.com/robotraconteur/labview/vip/wason_technology_llc_lib_robot_raconteur_for_labview-1.2.3.14.vip)
 
 ## Installation
 
