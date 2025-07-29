@@ -1,5 +1,5 @@
 <p align="center">
-<img width="680" height="310" alt="rr_labview_header" src="https://github.com/user-attachments/assets/4e9143b9-18bc-4b75-9cfd-1e9e6f00559f" />
+<img width="600" height="310" alt="rr_labview_header" src="https://github.com/user-attachments/assets/4e9143b9-18bc-4b75-9cfd-1e9e6f00559f" />
 </p>
 
 
