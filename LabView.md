@@ -1,15 +1,16 @@
 <p align="center">
-<img width="600" height="310" alt="rr_labview_header" src="https://github.com/user-attachments/assets/57906e64-8156-4724-9584-9cdf5866d10e" />
+<img width="680" height="310" alt="rr_labview_header" src="https://github.com/user-attachments/assets/4e9143b9-18bc-4b75-9cfd-1e9e6f00559f" />
 </p>
+
 
 # Robot Raconteur for LabVIEW Add-on
 
 The Robot Raconteur for LabVIEW Add-on is a product developed by Wason Technology, LLC that adds Robot Raconteur functionality to LabVIEW. The Add-on is installed into LabVIEW, and adds LabVIEW VIs for the Robot Raconteur Core library. The Add-on provides high API coverage, allowing for almost any type of Robot Raconteur client or service node to be implemented using LabVIEW. Unlike the other language bindings, the LabVIEW add-on is a commercial product developed by Wason Technology, LLC and requires a subscription license fee. The add-on has a 30 day trial license. Activation is handled using built-in add-on licensing support in LabVIEW.
 
 Robot Raconteur for LabVIEW is now available on the [NI Tools Network](https://www.ni.com/en/support/downloads/tools-network/download.robot-raconteur-for-labview.html)! 
-> The LabVIEW Tools Network is the premier app store equipping engineers and scientists with certified, third-party add-ons to help accelerate productivity and lower project costs. Developed by industry experts, 
+> The NI Tools Network is the premier app store equipping engineers and scientists with certified, third-party add-ons to help accelerate productivity and lower project costs. Developed by industry experts, 
 these cutting-edge technologies can expand the power of LabVIEW graphical system design software and NI modular I/O hardware. Each third-party product is 
-rigorously tested to meet all certification guidelines and ensure compatibility with LabVIEW. With hundreds of software add-ons, the LabVIEW Tools Network is part of a rich community of support to further the successful impact engineers and scientists have on our world.
+rigorously tested to meet all certification guidelines and ensure compatibility with LabVIEW. With hundreds of software add-ons, the NI Tools Network is part of a rich community of support to further the successful impact engineers and scientists have on our world.
 
 Install from the NI Tools Network using [VIPM](https://www.vipm.io/package/wason_technology_llc_lib_robot_raconteur_for_labview/).
 
